@@ -10,7 +10,7 @@ app = Flask(__name__)
 #define a function that returns a string 
 
 def hello_world():
-    return "Welcome to my Thirukural Website!"
+    return "Welcome to Lokesh Thirukural Website!"
 
 if __name__ == "__main__":
     app.run(debug=True)
