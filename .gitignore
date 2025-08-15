@@ -1,0 +1,15 @@
+# Python virtual environment
+Thiru/
+
+# Node modules
+/frontend/node_modules/
+
+# Environment variables
+.env
+
+# Build output
+/frontend/build/
+
+# IDE files
+.vscode/
+.idea/
